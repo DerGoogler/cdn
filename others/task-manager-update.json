@@ -1,5 +1,7 @@
 {
   "version": 2,
-  "changelog": [],
-  "download": "https://cdn.dergoogler.com/others/bundle.mx"
+  "changelog": [
+    "- Self update test"
+  ],
+  "download": "https://raw.githubusercontent.com/DerGoogler/cdn/refs/heads/master/others/bundle.mx"
 }
